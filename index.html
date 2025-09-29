@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Attendance Logger</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Attendance Logger</h1>
+
+  <div class="row">
+    <label for="nameSelect"><strong>Student:</strong></label>
+    <select id="nameSelect">
+      <option value="">— Select your name —</option>
+      <option>Felipe</option> 
+      <option>Ethan</option>
+      <option>Nicholas</option>
+      <option>Ernesto</option>
+      <option>Justin</option> 
+      <option>Colten</option>
+    </select>
+
+    <button id="logBtn" disabled>Log My Time</button>
+    <span class="small">30 days.</span>
+  </div>
+
+  <div id="status" class="status"></div>
+
+  <table id="historyTable" aria-label="Attendance history">
+    <thead>
+      <tr>
+        <th style="width: 40%;">Date</th>
+        <th>Status / Time</th>
+      </tr>
+    </thead>
+    <tbody id="historyBody">
+      <!-- Filled by JS -->
+    </tbody>
+  </table>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+

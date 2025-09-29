@@ -1,0 +1,54 @@
+body {
+  font-family: system-ui, Arial, sans-serif;
+  margin: 24px;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+select, button {
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+.status {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 16px;
+  width: 100%;
+  max-width: 520px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 6px 8px;
+  text-align: left;
+}
+
+th {
+  background: #f4f4f4;
+}
+
+.absent {
+  color: #b00000;
+  font-weight: 600;
+}
+
+.present {
+  color: #0a5c0a;
+  font-weight: 600;
+}
+
+.small {
+  color: #666;
+  font-size: 12px;
+}
+
